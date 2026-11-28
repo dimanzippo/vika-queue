@@ -25,5 +25,14 @@
   "kind": "group_join",
   "peer": 826065621,
   "text": "новый участник группы"
+ },
+ {
+  "ts": "2026-11-28 22:36",
+  "status": "unread",
+  "src": "collector",
+  "id": "join251700136",
+  "kind": "group_join",
+  "peer": 251700136,
+  "text": "новый участник группы"
  }
 ]
